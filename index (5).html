@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GK Olympiad Prep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header><h1>🏆 GK Olympiad Prep</h1><p>Practice section by section. Aim for 45+/50!</p></header>
+
+  <section id="menu" class="screen active">
+    <h2>Choose a section</h2>
+    <div id="sectionList" class="grid"></div>
+  </section>
+
+  <section id="quiz" class="screen">
+    <div class="top">
+      <button id="homeBtn" class="ghost">← Sections</button>
+      <span id="secName"></span>
+      <span id="score">Score: 0</span>
+    </div>
+    <div class="bar"><div id="barFill"></div></div>
+    <p id="counter"></p>
+    <div id="card" class="card">
+      <h3 id="question"></h3>
+      <div id="options"></div>
+      <div id="feedback" class="feedback hidden"></div>
+    </div>
+    <div class="actions">
+      <button id="confirmBtn" disabled>Confirm</button>
+      <button id="nextBtn" disabled>Next →</button>
+    </div>
+  </section>
+
+  <section id="result" class="screen">
+    <h2 id="resTitle"></h2>
+    <div class="big" id="resScore"></div>
+    <p id="resMsg"></p>
+    <div class="actions">
+      <button id="restartBtn">🔁 Restart this section</button>
+      <button id="menuBtn" class="ghost">All sections</button>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
